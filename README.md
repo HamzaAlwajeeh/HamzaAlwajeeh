@@ -1,6 +1,8 @@
 <!-- Animated Header Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1D4ED8,50:0F766E,100:0B0D12&height=210&section=header&text=Hamza%20Alwajeeh&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=Flutter%20Developer%20%E2%80%A2%20UI%2FUX%20Designer%20%E2%80%A2%20System%20Analyst&descSize=18&descAlignY=62&animation=fadeIn" width="100%" alt="Hamza Alwajeeh Banner" />
+  <a href="https://my-portfolio.hamza-alwajeeh.workers.dev/" target="_blank">
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1D4ED8,50:0F766E,100:0B0D12&height=210&section=header&text=Hamza%20Alwajeeh&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=Flutter%20Developer%20%E2%80%A2%20UI%2FUX%20Designer%20%E2%80%A2%20System%20Analyst&descSize=18&descAlignY=62&animation=fadeIn" width="100%" alt="Hamza Alwajeeh Banner" />
+  </a>
 </p>
 
 <p align="center">
@@ -9,15 +11,18 @@
 
 <!-- Animated Typing Subtitle -->
 <p align="center">
-  <a href="https://github.com/HamzaAlwajeeh">
+  <a href="https://my-portfolio.hamza-alwajeeh.workers.dev/" target="_blank">
     <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=700&size=22&duration=3200&pause=900&color=1D4ED8&center=true&vCenter=true&multiline=false&width=760&height=44&lines=Flutter+Developer+%E2%80%A2+Clean+Architecture+%26+BLoC;UI%2FUX+Designer+%E2%80%A2+Figma+%26+Design+Systems;Team+Leader+at+HAS+Technologies;Teaching+Assistant+at+Al-Rayan+University+(170%2B+Students)" alt="Typing SVG" />
   </a>
 </p>
 
-<!-- Social & Contact Links -->
+<!-- Portfolio & Social Links -->
 <p align="center">
+  <a href="https://my-portfolio.hamza-alwajeeh.workers.dev/" target="_blank">
+    <img src="https://img.shields.io/badge/🌐_Visit_My_Portfolio-1D4ED8?style=for-the-badge" alt="Visit My Portfolio" />
+  </a>
   <a href="https://linkedin.com/in/hamza-alwajeeh" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-1D4ED8?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://www.behance.net/gallery/245224751/MySalam-App-UIUX-Case-Study" target="_blank">
     <img src="https://img.shields.io/badge/Behance-0F766E?style=for-the-badge&logo=behance&logoColor=white" alt="Behance" />
@@ -50,6 +55,7 @@
 
 I’m **Hamza Yahya Alwajeeh**, a **Flutter Developer**, **UI/UX Designer**, and **System Analyst** focused on building scalable mobile applications, thoughtful product experiences, and clean software architectures.
 
+- 🌐 **Interactive Portfolio:** [my-portfolio.hamza-alwajeeh.workers.dev ↗](https://my-portfolio.hamza-alwajeeh.workers.dev/)
 - 🚀 **Team Leader, System Analyst & UI/UX Designer** at **HAS Technologies** — leading full product lifecycles from requirements analysis and Figma design systems to delivery.
 - 🎓 **Teaching Assistant** at **Al-Rayan University** — mentoring **170+ university students** in programming and software development.
 - 💼 **Freelance Flutter Developer** (formerly with **Bazar 4Tech**) — shipping production-ready Flutter apps with **Clean Architecture**, **BLoC/Cubit**, **MVVM**, and REST API integrations.
@@ -81,15 +87,19 @@ I’m **Hamza Yahya Alwajeeh**, a **Flutter Developer**, **UI/UX Designer**, and
 
 ### 🚀 Featured Projects
 
+> ✨ **Explore full project galleries, interactive screens & verified certificates on my live portfolio:** 👉 **[my-portfolio.hamza-alwajeeh.workers.dev ↗](https://my-portfolio.hamza-alwajeeh.workers.dev/)**
+
 <br />
 
 <!-- Project 1 -->
 <p align="center">
-  <img src="./assets/proj-tax-office.jpg" width="720" alt="Yemeni Tax Authority Mobile App" />
+  <a href="https://my-portfolio.hamza-alwajeeh.workers.dev/" target="_blank">
+    <img src="./assets/proj-tax-office.jpg" width="720" alt="Yemeni Tax Authority Mobile App" />
+  </a>
 </p>
 
 #### 🏛️ Yemeni Tax Authority — Mobile App
-`Graduation Project` · `Flutter` · `UI/UX` · `System Analysis`
+`Graduation Project` · `Flutter` · `UI/UX` · `System Analysis` · [View All 10 Screens on Portfolio ↗](https://my-portfolio.hamza-alwajeeh.workers.dev/)
 
 End-to-end mobile application for taxpayer onboarding, tax profile access, and obligations tracking...
 
@@ -107,11 +117,13 @@ End-to-end mobile application for taxpayer onboarding, tax profile access, and o
 
 <!-- Project 2 -->
 <p align="center">
-  <img src="./assets/proj-wadi-alain.jpg" width="720" alt="Wadi Al Ain Social Development Org." />
+  <a href="https://my-portfolio.hamza-alwajeeh.workers.dev/" target="_blank">
+    <img src="./assets/proj-wadi-alain.jpg" width="720" alt="Wadi Al Ain Social Development Org." />
+  </a>
 </p>
 
 #### 🤝 Wadi Al Ain Social Development Org.
-`HAS Technologies` · `Team Leader` · `System Analysis` · `UI/UX`
+`HAS Technologies` · `Team Leader` · `System Analysis` · `UI/UX` · [View on Portfolio ↗](https://my-portfolio.hamza-alwajeeh.workers.dev/)
 
 Official Phase 1 digital platform for institutional operations, community programs, and service management...
 
@@ -279,5 +291,7 @@ Always open to collaborating on impactful **Flutter apps**, **UI/UX design syste
 
 <!-- Animated Footer Wave -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0D12,50:0F766E,100:1D4ED8&height=110&section=footer" width="100%" alt="Footer Wave" />
+  <a href="https://my-portfolio.hamza-alwajeeh.workers.dev/" target="_blank">
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0D12,50:0F766E,100:1D4ED8&height=110&section=footer" width="100%" alt="Footer Wave" />
+  </a>
 </p>
