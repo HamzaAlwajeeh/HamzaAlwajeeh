@@ -14,7 +14,7 @@
   </a>
 </p>
 
-<!-- Quick Badges & Links -->
+<!-- Social & Contact Links -->
 <p align="center">
   <a href="https://linkedin.com/in/hamza-alwajeeh" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-1D4ED8?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -42,6 +42,8 @@
   <img src="https://img.shields.io/badge/B.Sc.%20IT%20GPA-96.20%25-1D4ED8?style=flat-square" alt="GPA 96.20%" />
 </p>
 
+<br />
+
 ---
 
 ### 👨‍💻 About Me
@@ -53,6 +55,8 @@ I’m **Hamza Yahya Alwajeeh**, a **Flutter Developer**, **UI/UX Designer**, and
 - 💼 **Freelance Flutter Developer** (formerly with **Bazar 4Tech**) — shipping production-ready Flutter apps with **Clean Architecture**, **BLoC/Cubit**, **MVVM**, and REST API integrations.
 - 🏆 **B.Sc. in Information Technology** — Al-Rayan University (**96.20% Cumulative GPA**).
 - 🌍 Based in **Hadramaut, Yemen** 🇾🇪 | Arabic & English.
+
+<br />
 
 ---
 
@@ -71,90 +75,181 @@ I’m **Hamza Yahya Alwajeeh**, a **Flutter Developer**, **UI/UX Designer**, and
   <img src="https://img.shields.io/badge/System_Analysis_%26_SDLC-1E293B?style=flat-square" />
 </p>
 
+<br />
+
 ---
 
-### 🚀 Featured Projects Showcase
+### 🚀 Featured Projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="./assets/proj-tax-office.jpg" width="100%" alt="Yemeni Tax Authority Mobile App" />
-      <br /><br />
-      <strong>🏛️ Yemeni Tax Authority — Mobile App</strong><br />
-      <sub>Graduation Project • Flutter • UI/UX • System Analysis</sub><br />
-      End-to-end mobile application for taxpayer onboarding, tax profile access, obligations tracking, and instant alerts across 10+ designed mobile interfaces.
-    </td>
-    <td width="50%" valign="top">
-      <img src="./assets/proj-wadi-alain.jpg" width="100%" alt="Wadi Al Ain Social Development Org." />
-      <br /><br />
-      <strong>🤝 Wadi Al Ain Social Development Org.</strong><br />
-      <sub>HAS Technologies • Team Leader • System Analysis & UI/UX</sub><br />
-      Official Phase 1 digital platform spanning 13 structured interfaces for institutional operations, community programs, and service management.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://shiny-twilight-82eceb.netlify.app/" target="_blank">
-        <img src="./assets/proj-hireme.jpg" width="100%" alt="HireMe Platform" />
-      </a>
-      <br /><br />
-      <strong>💼 HireMe — AI-Powered Hiring Platform</strong><br />
-      <sub>UI/UX Design • Web Platform</sub><br />
-      Modern Arabic recruitment platform for faster candidate screening and smart talent matching.<br />
-      🔗 <a href="https://shiny-twilight-82eceb.netlify.app/" target="_blank">Live Demo ↗</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://sioksa.com" target="_blank">
-        <img src="./assets/proj-sio.jpg" width="100%" alt="Sio E-Commerce" />
-      </a>
-      <br /><br />
-      <strong>🛍️ Sio — E-Commerce Platform</strong><br />
-      <sub>UI/UX & Digital Product</sub><br />
-      Clean, conversion-focused e-commerce shopping experience designed for smooth browsing and checkout.<br />
-      🔗 <a href="https://sioksa.com" target="_blank">Visit Website ↗</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/HamzaAlwajeeh/Daily-Cash" target="_blank">
-        <img src="./assets/proj-daily-cash.jpg" width="100%" alt="Daily-Cash App" />
-      </a>
-      <br /><br />
-      <strong>💰 Daily-Cash — Personal Finance App</strong><br />
-      <sub>Flutter • Dart • Mobile App</sub><br />
-      Streamlined daily expense and cash-flow tracker built with Flutter for fast financial logging.<br />
-      🔗 <a href="https://github.com/HamzaAlwajeeh/Daily-Cash" target="_blank">View on GitHub ↗</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/HamzaAlwajeeh/Clean-Architecture-Bookly-App" target="_blank">
-        <img src="./assets/proj-bookly.jpg" width="100%" alt="Bookly App" />
-      </a>
-      <br /><br />
-      <strong>📚 Bookly — Free Books Reader App</strong><br />
-      <sub>Flutter • Clean Architecture & MVVM</sub><br />
-      Feature-rich book discovery app implemented in both Clean Architecture and MVVM patterns.<br />
-      🔗 <a href="https://github.com/HamzaAlwajeeh/Clean-Architecture-Bookly-App" target="_blank">Clean Architecture ↗</a> · <a href="https://github.com/HamzaAlwajeeh/Bookly-App" target="_blank">MVVM ↗</a>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center" valign="top">
-      <a href="https://www.behance.net/gallery/245224751/MySalam-App-UIUX-Case-Study" target="_blank">
-        <img src="./assets/proj-mysalam.jpg" width="68%" alt="MySalam App UI/UX Case Study" />
-      </a>
-      <br /><br />
-      <strong>✨ MySalam App — Full UI/UX Case Study</strong><br />
-      <sub>User Research • Wireframing • High-Fidelity Design System</sub><br />
-      Comprehensive mobile product case study published on Behance.<br />
-      🔗 <a href="https://www.behance.net/gallery/245224751/MySalam-App-UIUX-Case-Study" target="_blank">View Case Study on Behance ↗</a>
-    </td>
-  </tr>
-</table>
+<br />
+
+<!-- Project 1 -->
+<p align="center">
+  <img src="./assets/proj-tax-office.jpg" width="720" alt="Yemeni Tax Authority Mobile App" />
+</p>
+
+#### 🏛️ Yemeni Tax Authority — Mobile App
+`Graduation Project` · `Flutter` · `UI/UX` · `System Analysis`
+
+End-to-end mobile application for taxpayer onboarding, tax profile access, and obligations tracking...
+
+<details>
+  <summary>Read more</summary>
+  <br />
+  Designed and built the complete taxpayer mobile experience across 10+ screens — including splash, 3-step onboarding, password reset, taxpayer instructions (individuals, companies, charities), home dashboard, and profile document management.
+</details>
+
+<br />
+
+---
+
+<br />
+
+<!-- Project 2 -->
+<p align="center">
+  <img src="./assets/proj-wadi-alain.jpg" width="720" alt="Wadi Al Ain Social Development Org." />
+</p>
+
+#### 🤝 Wadi Al Ain Social Development Org.
+`HAS Technologies` · `Team Leader` · `System Analysis` · `UI/UX`
+
+Official Phase 1 digital platform for institutional operations, community programs, and service management...
+
+<details>
+  <summary>Read more</summary>
+  <br />
+  Led system analysis, team coordination, and UI/UX design across 13 structured interfaces under HAS Technologies to digitize organizational workflows and community initiatives.
+</details>
+
+<br />
+
+---
+
+<br />
+
+<!-- Project 3 -->
+<p align="center">
+  <a href="https://shiny-twilight-82eceb.netlify.app/" target="_blank">
+    <img src="./assets/proj-hireme.jpg" width="720" alt="HireMe Platform" />
+  </a>
+</p>
+
+#### 💼 HireMe — AI-Powered Hiring Platform
+`UI/UX Design` · `Web Platform` · [Live Demo ↗](https://shiny-twilight-82eceb.netlify.app/)
+
+Modern Arabic recruitment platform for faster candidate screening and smart talent matching...
+
+<details>
+  <summary>Read more</summary>
+  <br />
+  Crafted a clean, Arabic-first recruitment interface featuring candidate analytics, smart job posting workflows, and streamlined screening to reduce traditional hiring time.
+</details>
+
+<br />
+
+---
+
+<br />
+
+<!-- Project 4 -->
+<p align="center">
+  <a href="https://sioksa.com" target="_blank">
+    <img src="./assets/proj-sio.jpg" width="720" alt="Sio E-Commerce" />
+  </a>
+</p>
+
+#### 🛍️ Sio — E-Commerce Platform
+`UI/UX` · `Digital Product` · [Visit Website ↗](https://sioksa.com)
+
+Clean, conversion-focused e-commerce shopping experience designed for smooth browsing and checkout...
+
+<details>
+  <summary>Read more</summary>
+  <br />
+  Focused on intuitive product discovery, responsive layouts, and frictionless user journeys tailored for modern online shoppers.
+</details>
+
+<br />
+
+---
+
+<br />
+
+<!-- Project 5 -->
+<p align="center">
+  <a href="https://github.com/HamzaAlwajeeh/Daily-Cash" target="_blank">
+    <img src="./assets/proj-daily-cash.jpg" width="720" alt="Daily-Cash App" />
+  </a>
+</p>
+
+#### 💰 Daily-Cash — Personal Finance App
+`Flutter` · `Dart` · [View on GitHub ↗](https://github.com/HamzaAlwajeeh/Daily-Cash)
+
+Streamlined daily expense and cash-flow tracker built with Flutter for fast financial logging...
+
+<details>
+  <summary>Read more</summary>
+  <br />
+  Lightweight mobile finance app enabling users to record daily income and expenses effortlessly with clean visual summaries and responsive mobile UI.
+</details>
+
+<br />
+
+---
+
+<br />
+
+<!-- Project 6 -->
+<p align="center">
+  <a href="https://github.com/HamzaAlwajeeh/Clean-Architecture-Bookly-App" target="_blank">
+    <img src="./assets/proj-bookly.jpg" width="720" alt="Bookly App" />
+  </a>
+</p>
+
+#### 📚 Bookly — Free Books Reader App
+`Flutter` · `Clean Architecture` · `MVVM` · [Clean Architecture ↗](https://github.com/HamzaAlwajeeh/Clean-Architecture-Bookly-App) · [MVVM ↗](https://github.com/HamzaAlwajeeh/Bookly-App)
+
+Feature-rich book discovery app implemented in both Clean Architecture and MVVM patterns...
+
+<details>
+  <summary>Read more</summary>
+  <br />
+  Integrates with book APIs to browse, search, rate, and preview free books, demonstrating maintainable separation of concerns, state management, and reusable Flutter widgets.
+</details>
+
+<br />
+
+---
+
+<br />
+
+<!-- Project 7 -->
+<p align="center">
+  <a href="https://www.behance.net/gallery/245224751/MySalam-App-UIUX-Case-Study" target="_blank">
+    <img src="./assets/proj-mysalam.jpg" width="720" alt="MySalam App UI/UX Case Study" />
+  </a>
+</p>
+
+#### ✨ MySalam App — Full UI/UX Case Study
+`User Research` · `Wireframing` · `Design System` · [View on Behance ↗](https://www.behance.net/gallery/245224751/MySalam-App-UIUX-Case-Study)
+
+Comprehensive mobile product case study covering user research, flows, and high-fidelity UI...
+
+<details>
+  <summary>Read more</summary>
+  <br />
+  End-to-end UX process documented on Behance — from problem discovery and user personas to interactive prototypes and a cohesive visual design system.
+</details>
+
+<br />
+
+---
 
 <details>
   <summary><strong>📂 More Open-Source Projects on GitHub (Click to expand)</strong></summary>
   <br />
 
-- 🔹 **Online Examination System** — Complete Laravel-based exam management system with Admin, Institution, and Student roles. → [GitHub](https://github.com/HamzaAlwajeeh/Online_Examination_System)
+- 🔹 **Online Examination System** — Laravel exam management system with Admin, Institution, and Student roles. → [GitHub](https://github.com/HamzaAlwajeeh/Online_Examination_System)
 - 🔹 **News App** — Flutter app fetching categorized real-time news via APIs. → [GitHub](https://github.com/HamzaAlwajeeh/News-App) · [Download APK](https://github.com/HamzaAlwajeeh/News-App/releases/download/v1.0.0/app-release.apk)
 - 🔹 **Collection App** — Flutter mobile app for collecting and displaying categorized items. → [GitHub](https://github.com/HamzaAlwajeeh/Collection-app)
 - 🔹 **Bank System** — Console-based bank account management system in C++. → [GitHub](https://github.com/HamzaAlwajeeh/Bank-System)
@@ -162,22 +257,17 @@ I’m **Hamza Yahya Alwajeeh**, a **Flutter Developer**, **UI/UX Designer**, and
 
 </details>
 
+<br />
+
 ---
 
-### 📊 GitHub Analytics & Activity
-
-<p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=HamzaAlwajeeh&show_icons=true&hide_border=false&title_color=3B82F6&icon_color=14B8A6&text_color=E2E8F0&bg_color=0B0D12&border_color=1E293B" alt="Hamza's GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HamzaAlwajeeh&layout=compact&hide_border=false&title_color=3B82F6&text_color=E2E8F0&bg_color=0B0D12&border_color=1E293B" alt="Top Languages" />
-</p>
+### 🔥 GitHub Streak
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=HamzaAlwajeeh&background=0B0D12&border=1E293B&ring=1D4ED8&fire=14B8A6&currStreakLabel=3B82F6&sideLabels=E2E8F0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8" alt="GitHub Streak" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=HamzaAlwajeeh&bg_color=0B0D12&color=E2E8F0&line=1D4ED8&point=14B8A6&area=true&area_color=1D4ED8&hide_border=false" width="100%" alt="Contribution Activity Graph" />
-</p>
+<br />
 
 ---
 
